@@ -73,7 +73,6 @@ instance/
 
 # Sphinx documentation
 docs/_build/
-AGENTS.md
 # PyBuilder
 target/
 
